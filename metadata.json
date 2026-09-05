@@ -1,0 +1,8 @@
+{
+  "name": "Frosted Screen Wiper",
+  "description": "Interactive foggy window cleaned with a closed fist tracked by the webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
